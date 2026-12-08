@@ -33,8 +33,8 @@ describe('adicionar cursos ao carrinho no site público', function (): void {
             ->assertSee('Curso de Fisiologia do Exercício')
             ->assertSee('Curso de Avaliação Física Funcional')
             ->assertSee('Adicionar ao Carrinho')
-            ->assertActionExists('addToCartAction')
-            ->assertActionExists('cartAction');
+            ->assertActionExists('addToCart')
+            ->assertActionExists('cart');
     });
 
     it('coloca o curso no carrinho e abre o painel do carrinho', function (): void {
@@ -159,8 +159,8 @@ describe('adicionar cursos ao carrinho no site público', function (): void {
         $cartService->clear();
 
         Livewire::test(CoursePurchase::class, ['course' => $course])
-            ->assertActionExists('addToCartAction')
-            ->assertActionExists('cartAction')
+            ->assertActionExists('addToCart')
+            ->assertActionExists('cart')
             ->callAction(TestAction::make('addToCart'))
             ->assertActionMounted('cart');
 
