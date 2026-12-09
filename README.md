@@ -12,7 +12,7 @@
     <a href="https://filamentphp.com"><img alt="Filament v5" src="https://img.shields.io/badge/Filament-v5-eab308?style=for-the-badge"></a>
     <a href="https://laravel.com"><img alt="Laravel v13+" src="https://img.shields.io/badge/Laravel-v13+-FF2D20?style=for-the-badge&logo=laravel"></a>
     <a href="https://livewire.laravel.com"><img alt="Livewire v4" src="https://img.shields.io/badge/Livewire-v4-FB70A9?style=for-the-badge"></a>
-    <a href="https://php.net"><img alt="PHP 8.5+" src="https://img.shields.io/badge/PHP-8.5+-777BB4?style=for-the-badge&logo=php"></a>
+    <a href="https://php.net"><img alt="PHP 8.6+" src="https://img.shields.io/badge/PHP-8.6+-777BB4?style=for-the-badge&logo=php"></a>
 </p>
 
 ## Sobre o labSIS KIT

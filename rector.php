@@ -24,7 +24,7 @@ return RectorConfig::configure()
         LaravelSetList::LARAVEL_COLLECTION,
         LaravelSetList::LARAVEL_TYPE_DECLARATIONS,
     ])
-    ->withPhpSets(php84: true)
+    ->withPhpSets(php86: true)
     ->withPreparedSets(
         deadCode: true,
         codeQuality: true,
