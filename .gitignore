@@ -34,3 +34,4 @@ Thumbs.db
 .gemini*
 auth.json
 graphify-out/
+.vitest/
